@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Synix Terminal</title>
+  <meta
+    name="description"
+    content="Synix Terminal is a cinematic prank website with animated faux cybersecurity visuals for fun only."
+  >
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="scanlines"></div>
+  <div class="orb orb-a"></div>
+  <div class="orb orb-b"></div>
+
+  <header class="topbar">
+    <div class="brand-wrap">
+      <div class="brand-mark">S</div>
+      <div>
+        <p class="eyebrow">Prank Interface</p>
+        <h1>Synix Terminal</h1>
+      </div>
+    </div>
+
+    <div class="status-cluster">
+      <div class="status-pill live">
+        <span class="dot"></span>
+        Simulation Active
+      </div>
+      <div class="status-pill">Safe Demo</div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="hero card">
+      <div class="hero-copy">
+        <p class="eyebrow">Cinematic Fake Console</p>
+        <h2>Looks intense. Does nothing real.</h2>
+        <p class="hero-text">
+          A responsive prank website with dramatic fake terminal output, animated scans,
+          fictional breach meters, and zero real hacking features.
+        </p>
+
+        <div class="cta-row">
+          <button class="cta primary" id="triggerSequence" type="button">Launch Sequence</button>
+          <button class="cta secondary" id="shuffleFields" type="button">Shuffle Nodes</button>
+        </div>
+
+        <div class="disclaimer">
+          <strong>Fun Only:</strong> This website is a visual prank and simulation. No real hacking,
+          scanning, access, or network activity happens here.
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="core-shell">
+          <div class="core-ring ring-one"></div>
+          <div class="core-ring ring-two"></div>
+          <div class="core-ring ring-three"></div>
+          <div class="core-center">
+            <span>SYNIX</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card terminal-panel">
+        <div class="panel-head">
+          <span>Threat Feed</span>
+          <span class="tiny-label">mock://synix.feed</span>
+        </div>
+        <div class="terminal-window" id="terminalOutput" aria-live="polite"></div>
+      </article>
+
+      <article class="card score-panel">
+        <div class="panel-head">
+          <span>Simulation Metrics</span>
+          <span class="tiny-label">visual only</span>
+        </div>
+
+        <div class="metric-list">
+          <div class="metric-item">
+            <span>Phantom Signal</span>
+            <strong id="signalValue">87%</strong>
+          </div>
+          <div class="meter"><span id="signalMeter"></span></div>
+
+          <div class="metric-item">
+            <span>Decoy Firewall</span>
+            <strong id="firewallValue">LOCKED</strong>
+          </div>
+          <div class="meter alt"><span id="firewallMeter"></span></div>
+
+          <div class="metric-item">
+            <span>Trace Echo</span>
+            <strong id="traceValue">12 ms</strong>
+          </div>
+          <div class="meter gold"><span id="traceMeter"></span></div>
+        </div>
+      </article>
+
+      <article class="card fields-panel">
+        <div class="panel-head">
+          <span>Ethical Hacking Modules</span>
+          <span class="tiny-label">fictional</span>
+        </div>
+
+        <div class="field-grid" id="fieldGrid">
+          <button class="field-chip" type="button">Packet Mirage</button>
+          <button class="field-chip" type="button">Zero-Day Theater</button>
+          <button class="field-chip" type="button">Proxy Nebula</button>
+          <button class="field-chip" type="button">Cipher Pulse</button>
+          <button class="field-chip" type="button">Phantom Recon</button>
+          <button class="field-chip" type="button">Dark Grid Audit</button>
+          <button class="field-chip" type="button">Exploit Sandbox</button>
+          <button class="field-chip" type="button">Signal Vault</button>
+          <button class="field-chip" type="button">Matrix Spoof</button>
+        </div>
+      </article>
+
+      <article class="card entry-panel">
+        <div class="panel-head">
+          <span>Fake Access Form</span>
+          <span class="tiny-label">always harmless</span>
+        </div>
+
+        <form class="prank-form" id="prankForm">
+          <label>
+            Alias
+            <input type="text" name="alias" placeholder="ghost_operator" autocomplete="off">
+          </label>
+          <label>
+            Mission Tag
+            <input type="text" name="mission" placeholder="NEON-DELTA" autocomplete="off">
+          </label>
+          <label>
+            Access Level
+            <select name="level">
+              <option>Observer</option>
+              <option>Shadow Root</option>
+              <option>Quantum Echo</option>
+            </select>
+          </label>
+          <button class="cta primary wide" type="submit">Inject Fake Breach</button>
+        </form>
+
+        <p class="form-note" id="formNote">
+          Submit the form to trigger an animated prank alert. Nothing is stored or sent anywhere.
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Synix Terminal is a front-end prank experience built for GitHub publishing and harmless fun.</p>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
